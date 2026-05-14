@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+node_modules/
+.next/
+.env
+firebase-adminsdk.json
+*.json
+reports/
+*.pyc
