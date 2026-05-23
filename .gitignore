@@ -4,6 +4,7 @@ node_modules/
 .next/
 .env
 firebase-adminsdk.json
+firebase_key.json
 *.json
 reports/
 *.pyc
